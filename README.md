@@ -1,9 +1,14 @@
 # MULTI SENDER PRO
 
-- Rebranding ID: 671a8eedb846616dd72d5fa7
-- User ID: 62a603793658cbc821fea105
-- App name: MULTI SENDER PRO
-- Product name: Button Sender
+MULTI SENDER PRO by DIGITAL PLUS.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/7b6aa8f4-c65c-41b7-b000-751378ec5a0c.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/7b6aa8f4-c65c-41b7-b000-751378ec5a0c.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/multi-sender-pro/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **MULTI SENDER PRO** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/multi-sender-pro/releases/latest) and reinstall.
